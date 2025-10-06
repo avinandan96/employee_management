@@ -1,0 +1,43 @@
+
+/* ************************************** */
+.main .main_chat{
+    width: 220px;
+    margin: 3px 4px 0px 0px;
+    background: rgb(228, 224, 224);
+    /* padding-top: 8px; */
+    /* border: 1px solid red; */
+}
+.main .main_chat .person{
+    /* height: 40px; */
+    margin-top: 1px;
+    padding: 3px 0px 3px 9px;
+    display: flex;
+    align-items: center;
+    background: #96999b;
+    /* border: 1px solid red; */
+}
+.main .main_chat .person .image{
+    /* height: 100%; */
+    border-radius: 50%;
+    padding: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    border: 2px solid white;
+}
+.main .main_chat .person .image img{
+    /* height: 100%; */
+    width: 30px;
+    border-radius: 50%;
+}
+.main .main_chat .person h3{
+    margin-left: 9px;
+    font-size: 17px;
+    font-family: sans-serif;
+    color: white;
+    color: rgb(77, 73, 73);
+}
+.main .main_chat a{
+    text-decoration: none;
+}

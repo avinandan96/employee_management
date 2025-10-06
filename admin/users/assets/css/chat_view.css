@@ -1,0 +1,123 @@
+
+/* ************************************** */
+.main .main_view{
+    margin-top:9px;
+   width: 79%;
+   height: 540px;
+   box-shadow: 0px 0px 7px 3px gray;
+   border-radius: 8px;
+   position: absolute;
+   left: 5PX;
+   background-color: rgb(241, 237, 237);
+   /* border: 1px solid rgb(51, 46, 46); */
+}
+.main .main_view .person{
+    height: 38px;
+    display: flex;
+    align-items: center;
+    padding: 5px 0px 5px 5px;
+    background: rgb(253, 252, 252);
+    border-radius: 8px;
+    box-shadow: 0px 2px 6px 1px #c3bbbb;
+    /* border: 1px solid green; */
+}
+.main .main_view .person h3{
+    color: rgb(68, 65, 65);
+    font-size: 16px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.main .main_view .person .image{
+    width: 38px;
+     height: 100%;
+    border-radius: 50%;
+    /* border: 1px solid blue; */
+}
+.main .main_view .person h3{
+    margin-left: 7px;
+}
+.main .main_view .person .image img{
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+}
+.main .main_view .input{
+    bottom: 5px;
+    width: 98%;
+    padding:0 5px;
+    position: absolute;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* border: 1px solid red; */
+}
+.main .main_view .input input{
+    height: 90%;
+    width: 94%;
+    outline: none;
+    padding-left: 8px;
+    border: 1px solid gainsboro;
+    background: white;
+    border-radius: 20px;
+}
+.main .main_view .input .icon{
+    border-radius: 50%;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(92, 218, 92);
+    /* border: 1px solid red; */
+}
+.main .main_view .input .icon i{
+    color: white;
+    font-size: 16px;
+}
+
+
+
+.main .main_chat{
+    width: 220px;
+    height: 96%;
+    margin: 2px 4px 0px 0px;
+    background: rgb(228, 224, 224);
+    position: absolute;
+    right: 0;
+    /* padding-top: 8px; */
+    /* border: 1px solid red; */
+}
+.main .main_chat .person{
+    /* height: 40px; */
+    margin-top: 1px;
+    padding: 3px 0px 3px 9px;
+    display: flex;
+    align-items: center;
+    background: #96999b;
+    /* border: 1px solid red; */
+}
+.main .main_chat .person .image{
+    /* height: 100%; */
+    border-radius: 50%;
+    padding: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    border: 2px solid white;
+}
+.main .main_chat .person .image img{
+    /* height: 100%; */
+    width: 30px;
+    border-radius: 50%;
+}
+.main .main_chat .person h3{
+    margin-left: 9px;
+    font-size: 15px;
+    font-family: sans-serif;
+    color: white;
+    color: rgb(77, 73, 73);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.main .main_chat a{
+    text-decoration: none;
+}
